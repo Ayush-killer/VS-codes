@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>VS Code Pro Max | Ultimate IDE</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/theme/dracula.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/hint/show-hint.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="splash">
+        <div class="logo"><span style="font-size: 30px;">{ }</span> PRO IDE</div>
+        <div class="loader" style="margin-top: 20px;"></div>
+        <p style="color: #8b949e; margin-top: 15px;">Setting up Intellisense...</p>
+    </div>
+
+    <header>
+        <div class="logo"><span>VS</span> CODE</div>
+        <button class="run-btn" onclick="openPreview()">RUN ▶</button>
+    </header>
+
+    <div class="tabs-container">
+        <button class="tab active" onclick="switchTab(this, 'html-box')">index.html</button>
+        <button class="tab" onclick="switchTab(this, 'css-box')">style.css</button>
+        <button class="tab" onclick="switchTab(this, 'js-box')">script.js</button>
+    </div>
+
+    <div id="editor-container">
+        <div id="html-box" class="editor-box active"><textarea id="html-code"></textarea></div>
+        <div id="css-box" class="editor-box"><textarea id="css-code"></textarea></div>
+        <div id="js-box" class="editor-box"><textarea id="js-code"></textarea></div>
+    </div>
+
+    <div class="intellisense-label">EMMET & AUTO-COMPLETE ON ⚡</div>
+
+    <div id="preview-panel">
+        <div class="preview-header">
+            <button class="close-preview" onclick="closePreview()">BACK</button>
+            <span>Browser Preview</span>
+        </div>
+        <iframe id="output"></iframe>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/xml/xml.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/css/css.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/javascript/javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/hint/show-hint.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/hint/xml-hint.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/hint/html-hint.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/hint/css-hint.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/hint/javascript-hint.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/edit/closetag.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/edit/closebrackets.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/addon/selection/active-line.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
